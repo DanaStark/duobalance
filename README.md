@@ -2,6 +2,8 @@
 
 Планировщик для пары. В проекте есть личные и общие задачи, календарь, история и еженедельный баланс нагрузки.
 
+[Открыть DuoBalance](https://duobalance-tawny.vercel.app/). Рабочая сборка загружена в проект Vercel `danastark/duobalance` через **Drop to Deploy**. Чтобы обновить её, соберите приложение с настройками Supabase, загрузите `dist` и выберите **Deploy to an existing project → duobalance**. Связь между GitHub и Vercel пока не настроена.
+
 ## Размещение на бесплатных тарифах
 
 1. Создайте проект **DuoBalance** в [Supabase Dashboard](https://supabase.com/dashboard) с тарифом Free. В проекте откройте **SQL Editor → New query**, вставьте содержимое [schema.sql](schema.sql) и нажмите **Run**. Скрипт предназначен для первой настройки пустой базы.
